@@ -1,8 +1,16 @@
 {
-	"plugins": [],
-	"version": "5.1.1",
-	"packageManager": "npm",
-	"lastOpenedScene": "/assets/example.scene",
-	"compressedTexturesEnabled": false,
-	"compressedTexturesEnabledInPreview": false
+    "plugins": [],
+    "version": "5.1.1",
+    "packageManager": "npm",
+    "lastOpenedScene": "/assets/example.scene",
+    "compressedTexturesEnabled": false,
+    "compressedTexturesEnabledInPreview": false,
+    "publishMetadata": {
+        "title": "SignalScape",
+        "description": "",
+        "projectVersion": "1.0.0",
+        "tags": "",
+        "updatedAt": "2026-05-29T05:48:43.067Z",
+        "cloudProjectId": "kVWGZO02kZlzWKuOPjge"
+    }
 }
